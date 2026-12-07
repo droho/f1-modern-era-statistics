@@ -1,4 +1,4 @@
-# F1 Records Lab v1.4
+# F1 Records Lab v1.5
 
 Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
@@ -27,3 +27,7 @@ Zmiana wyłącznie wizualna: favicon, ikona mobilna i dekoracyjna ilustracja her
 ## v1.4
 
 Nazwa wyświetlana F1 Records Lab, adres repozytorium pozostaje bez zmian. Większa grafika nagłówka z maską gradientową, ikony statystyk, normalne przewijanie strony i przyklejony nagłówek tabeli na szerokich ekranach. Na węższych ekranach pozostaje przewijanie poziome tabeli, bez osobnego przewijania pionowego; nagłówek nie jest przyklejony pionowo. Wyróżnienie miejsc 1–3 uwzględnia rzeczywistą pozycję w rankingu (także po wyszukaniu i przy remisach). Dane i obliczenia bez zmian; JavaScript zmieniony tylko w celu oznaczenia pozycji w DOM.
+
+## v1.5
+
+Krótkie podpowiedzi przy filtrach, kontekstowe przykłady wybranej metody, rozwijany przewodnik po wszystkich opcjach, kategoriach i kolumnach. Objaśnienia aktualizują się po zmianie filtrów, bez ingerencji w silnik i dane.
