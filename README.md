@@ -1,2 +1,21 @@
-# f1-modern-era-statistics
-Historical Formula 1 statistics and normalized records, 1950–2026.
+# F1 Modern Era Statistics v1.2
+
+Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
+
+Źródło: [F1DB v2026.23.0](https://github.com/f1db/f1db/releases/tag/v2026.23.0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Przetworzone dane: agregaty kierowca–sezon i chronologiczne zdarzenia kierowca–GP. `data.json` jest wersją maszynową, `data.js` identycznym zbiorem dla przeglądarki. Baza SQLite nie jest publikowana. Odtworzenie: `python build_data.py ścieżka/do/f1db.db`. Skrypt jest przypisany do snapshotu 1950–2026; sprawdza agregaty sześciu kategorii w bazie względem danych wyścigowych.
+
+## Metodologia
+
+- Klasyczna: osiągnięcia w wybranych latach; All Time obejmuje Indianapolis 500 (1950–1960), historycznie zaliczane do mistrzostw. Wyniki sprzed wybranego okresu są pomijane, bez wyjątku dla kierowców z przełomu epok.
+- Normalizacja sezonów: suma osiągnięć w sezonie × GP referencyjne / liczba rozegranych rund sezonu. Nie uzupełniamy brakujących startów.
+- Równoważna kariera: osiągnięcia / starty × N. Minimum grupy odniesienia niezależne od filtra rankingu. Średnia i mediana liczone dla grupy odniesienia, nie zależą od kategorii i wyszukiwania. Można wybrać wszystkich kierowców ze startem, średnią pary lub ręczne N. Ekstrapolacja, nie prognoza; bez łączenia z korektą sezonów.
+- Pierwsze N startów: faktyczny dorobek od pierwszego weekendu w wybranym zakresie aż do N-tego startu włącznie; kierowcy z mniejszą liczbą startów nie są klasyfikowani. Wliczamy także pole position z weekendów bez startu, jeżeli miały miejsce przed N-tym startem. Kolumny klasyczne i liczba startów obejmują cały wybrany okres, skuteczność w tym trybie wyłącznie pierwsze N startów. Sortowanie nie zmienia metody.
+- Współdzielone samochody: pełne osiągnięcie dla każdego sklasyfikowanego kierowcy; najlepsze klasyfikowane miejsce na GP, bez podwójnego liczenia jednej osoby. Punkty jednolite 25–18–15–12–10–8–6–4–2–1, bez sprintów, bonusów, redukcji i dzielenia za współdzielone samochody. Nie są to oficjalne punkty mistrzostw.
+- Remisy wspólne, zaokrąglanie dopiero do prezentacji. Na start = osiągnięcia/start × 100% (punkty: punkty/start); pole position możliwe także bez startu. Ranking pomija wynik zerowy w wybranej metodzie; średnia obejmuje również kierowców bez osiągnięć w danej kategorii. Zmiana pozycji odnosi się do klasycznego rankingu tej samej grupy.
+- Pole position, Grand Slamy i najszybsze okrążenia zgodnie z F1DB; pełna historyczna weryfikacja niezależna nie została wykonana.
+
+## v1.2
+
+77 sezonów, 1172 rundy, 794 kierowców z co najmniej jednym startem. Modern Era: 57 sezonów, 988 rund, 394 kierowców. Zachowane wszystkie sumy dziesięciu metryk z v1.1 dla Modern Era. Szerszy widok, większa typografia, przyklejony nagłówek przewijanej tabeli, osobne pola metody i sortowania, dokładność skuteczności do dwóch miejsc, lokalne zapamiętywanie filtrów (jeżeli przeglądarka zezwala), reset, skróty minimum, TOP 10/30/50/wszyscy, niezależne minimum grupy odniesienia. Eksport CSV obejmuje wszystkie wyniki zgodne z wyszukiwaniem, nie tylko widoczne wiersze.
+
+Niezależna strona statystyczna, bez powiązania z Formula One Management.
