@@ -1,4 +1,4 @@
-# F1 Modern Era Statistics v1.2
+# F1 Modern Era Statistics v1.3
 
 Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
@@ -19,3 +19,7 @@ Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era
 77 sezonów, 1172 rundy, 794 kierowców z co najmniej jednym startem. Modern Era: 57 sezonów, 988 rund, 394 kierowców. Zachowane wszystkie sumy dziesięciu metryk z v1.1 dla Modern Era. Szerszy widok, większa typografia, przyklejony nagłówek przewijanej tabeli, osobne pola metody i sortowania, dokładność skuteczności do dwóch miejsc, lokalne zapamiętywanie filtrów (jeżeli przeglądarka zezwala), reset, skróty minimum, TOP 10/30/50/wszyscy, niezależne minimum grupy odniesienia. Eksport CSV obejmuje wszystkie wyniki zgodne z wyszukiwaniem, nie tylko widoczne wiersze.
 
 Niezależna strona statystyczna, bez powiązania z Formula One Management.
+
+## v1.3
+
+Zmiana wyłącznie wizualna: favicon, ikona mobilna i dekoracyjna ilustracja hero wygenerowane dla projektu, bez oficjalnych znaków F1. Pliki graficzne zoptymalizowane do PNG i WebP. Wykres na ilustracji ma charakter symboliczny, nie przedstawia danych. Dane, metody obliczeń i zapamiętywanie filtrów bez zmian.
