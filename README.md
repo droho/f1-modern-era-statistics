@@ -1,4 +1,4 @@
-# F1 Records Lab v1.8
+# F1 Records Lab v1.9
 
 Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
@@ -45,3 +45,9 @@ W rankingu odsetka torów ze zwycięstwem dodatkowe minimum odwiedzonych obiekt�
 ## v1.8
 
 Sortowanie kliknięciem nagłówków liczbowych w Rankingach, Mistrzostwach i Torach; drugie kliknięcie odwraca kolejność, aktywny nagłówek ma strzałkę i aria-sort. Filtr sortowania jest synchronizowany; brakujące wartości pozostają na końcu. Po odwróceniu kolejności pozycje nadal oznaczają miejsce w rankingu od najlepszego wyniku dla danej kolumny. CSV zapisuje kierunek sortowania. Ikony pomocy nie uruchamiają sortowania. Dane i wzory bez zmian.
+
+## v1.9
+
+Profile 78 torów, 160 historycznych konfiguracji z przypisaniami do 1172 GP. W zakładce Tory wybór obiektu pokazuje kartę i rekord zwycięstw w wybranym okresie (niezależnie od wyszukiwania, metody i minimum startów). Domyślna nitka jest ostatnią używaną w wybranym okresie, a gdy tor nie gościł wtedy GP, ostatnią historyczną. Selektor konfiguracji zmienia wyłącznie ilustrację; ranking nadal obejmuje cały obiekt. Miniatury w widoku torów kierowcy przedstawiają ostatnią konfigurację, na której wystartował w wybranym okresie. Długość i liczba zakrętów odpowiadają ostatniemu GP na danej nitce w bazie.
+
+SVG: Jules Roy / F1DB, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [źródło przypięte do v2026.23.0](https://github.com/f1db/f1db/tree/v2026.23.0/src/assets/circuits/white-outline). Oryginalne białe kontury, bez modyfikacji plików. `build_circuits.py` odtwarza metadane; opcjonalne `--fetch-svg` pobiera jednorazowo wszystkie oryginały. Strona korzysta tylko z lokalnych plików, bez zewnętrznych żądań.
