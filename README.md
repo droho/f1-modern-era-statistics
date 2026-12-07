@@ -1,4 +1,4 @@
-# F1 Records Lab v1.6
+# F1 Records Lab v1.7
 
 Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
@@ -35,3 +35,9 @@ Krótkie podpowiedzi przy filtrach, kontekstowe przykłady wybranej metody, rozw
 ## v1.6
 
 Kompaktowa pomoc na żądanie: ikony informacyjne przy filtrach i kolumnach (najechanie, fokus, kliknięcie lub dotyk), przycisk Pomoc otwierający pełny przewodnik wraz z dynamicznymi przykładami, krótkie podsumowanie metody pod filtrami. Stan przewodnika zapamiętywany lokalnie, jeśli przeglądarka na to pozwala. Bez zmian w danych i silniku obliczeniowym.
+
+## v1.7
+
+Dwie niezależne zakładki: Mistrzostwa (oficjalna klasyfikacja końcowa, tytuły, wicemistrzostwa, TOP 3/5, serie, średnia pozycji, skuteczność, wspólna liczba sezonów i pierwsze N sezonów) oraz Tory (78 obiektów, 10 kategorii, skuteczność i równoważne starty, wszechstronność, porównanie pary oraz lista torów kierowcy z zerowymi wynikami). Sezon kariery oznacza co najmniej 1 GP rozpoczęte, opcjonalny próg procentowego udziału dotyczy wszystkich statystyk mistrzostw. Średnia miejsca tylko z klasyfikowanych sezonów. Serie tytułów w kolejnych latach; serie zwycięstw na torze w kolejnych rundach tego obiektu. Identyfikator toru według F1DB niezależnie od konfiguracji i nazwy GP; typ toru według rundy. Zakładki mają osobny zakres lat inicjowany z głównego rankingu; oryginalny silnik i pliki danych pozostają bez zmian. `python build_extra.py ścieżka/do/f1db.db` generuje `extra-data.js` z tego samego snapshotu, z kontrolą SHA-256, zgodności rekordów wyścigowych i tytułów. Oficjalna klasyfikacja mistrzostw zawiera historyczne zasady punktacji, w tym sprinty; nie przeliczamy tytułów według punktów jednolitych.
+
+W rankingu odsetka torów ze zwycięstwem dodatkowe minimum odwiedzonych obiektów (domyślnie 5, konfigurowalne) ogranicza wpływ bardzo małej próby.
