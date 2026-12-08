@@ -77,3 +77,10 @@ Granatowe nagłówki grup ustawień z czerwonymi numerami. Tryb kompaktowy zwija
 - New UI strings should use `F1_T()` and the dictionary; never translate data keys, IDs or statistical formulas.
 
 - Review r2: URL > saved choice > Polish if present in navigator.languages or navigator.language > English. Cache keys updated for changed UI assets.
+
+## v1.12.1 (review build)
+- Unified filter grouping, numbered headers, help styling and rank podium accents across all ranking views, including dynamically rebuilt extra panels. Existing controls and calculations remain unchanged.
+- Language fallback also checks `Intl.DateTimeFormat().resolvedOptions().locale`; explicit URL and saved choices retain priority.
+- All-column result bars intentionally deferred.
+
+- Review r2: country filter in Circuits, derived from F1DB circuit country IDs; countries and circuit/type choices depend on selected years. Invalid selections reset to all. All track calculations use the filtered rounds, with country included in compact summary and track CSV (stable ID). The global top statistics remain the era/year overview.

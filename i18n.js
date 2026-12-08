@@ -2,6 +2,9 @@
 const F1_LANG=document.documentElement.lang;
 const F1_LOCALE=F1_LANG==='pl'?'pl-PL':'en-GB';
 const F1_DICTIONARY=Object.freeze({
+  "Kraj": "Country",
+  "Wszystkie kraje": "All countries",
+  "Kraj położenia toru według F1DB, nie nazwa Grand Prix. Dostępne kraje zależą od wybranych lat; filtr ogranicza wszystkie wyniki torów.": "Country where the circuit is located, according to F1DB, not the Grand Prix name. Available countries depend on the selected years; the filter restricts all circuit results.",
   "Starty": "Race starts",
   "Zwycięstwa": "Race wins",
   "Podia": "Podiums",
@@ -359,10 +362,10 @@ const F1_DICTIONARY=Object.freeze({
   "uliczny": "street",
   "drogowy": "road",
   "Język": "Language",
-  "1950–2026 · Rekordy na równych zasadach · v1.12": "1950–2026 · Records on equal terms · v1.12"
+  "1950–2026 · Rekordy na równych zasadach · v1.12.1": "1950–2026 · Records on equal terms · v1.12.1"
 });
 const F1_T=s=>F1_LANG==='en'?(F1_DICTIONARY[s]??s):s;
-const F1_CSV_PL=Object.freeze({"rank": "pozycja", "driver": "kierowca", "year": "sezon", "raw": "wynik_rzeczywisty", "method": "metoda", "adjusted": "wynik_po_korekcie", "raw_rank": "pozycja_klasyczna", "method_rank": "pozycja_metody", "starts_full_period": "starty_caly_okres", "per_start": "na_start", "reference_GP_per_season": "referencyjne_GP_na_sezon", "reference_starts": "referencyjne_starty", "reference_mode": "tryb_odniesienia", "reference_cohort_count": "liczebnosc_grupy", "reference_cohort_minimum": "minimum_grupy", "minimum_starts": "minimum_startow", "from_year": "od_sezonu", "to_year": "do_sezonu", "sort": "sortowanie", "sort_direction": "kierunek_sortowania", "name": "nazwa", "value": "wynik", "rate": "skutecznosc", "sample": "proba", "detail": "szczegoly", "metric": "kategoria", "from": "od", "to": "do", "minimum": "minimum", "minimum_tracks": "minimum_torow", "reference": "odniesienie", "season_participation_pct": "udzial_w_sezonie_pct", "circuit": "tor", "view": "widok", "driver_a": "kierowca_a", "driver_b": "kierowca_b"});
+const F1_CSV_PL=Object.freeze({"rank": "pozycja", "driver": "kierowca", "year": "sezon", "raw": "wynik_rzeczywisty", "method": "metoda", "adjusted": "wynik_po_korekcie", "raw_rank": "pozycja_klasyczna", "method_rank": "pozycja_metody", "starts_full_period": "starty_caly_okres", "per_start": "na_start", "reference_GP_per_season": "referencyjne_GP_na_sezon", "reference_starts": "referencyjne_starty", "reference_mode": "tryb_odniesienia", "reference_cohort_count": "liczebnosc_grupy", "reference_cohort_minimum": "minimum_grupy", "minimum_starts": "minimum_startow", "from_year": "od_sezonu", "to_year": "do_sezonu", "sort": "sortowanie", "sort_direction": "kierunek_sortowania", "name": "nazwa", "value": "wynik", "rate": "skutecznosc", "sample": "proba", "detail": "szczegoly", "metric": "kategoria", "from": "od", "to": "do", "minimum": "minimum", "minimum_tracks": "minimum_torow", "reference": "odniesienie", "season_participation_pct": "udzial_w_sezonie_pct", "circuit": "tor", "country": "kraj", "view": "widok", "driver_a": "kierowca_a", "driver_b": "kierowca_b"});
 const F1_CSV_HEADERS=r=>F1_LANG==='pl'?r.map(k=>F1_CSV_PL[k]??k):r;
 const F1_CSV_ROW=(r,decimalCols)=>F1_LANG==='pl'?r.map((v,i)=>decimalCols.includes(i)&&v!==''&&v!=null?String(v).replace('.',','):v):r;
 // Translate static markup before the statistical renderer and help modules initialize.
