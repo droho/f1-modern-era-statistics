@@ -71,3 +71,9 @@ Jasna paleta Racing Red (#C51B2E), Midnight Blue (#263E60), Steel Blue (#E9EEF5)
 ## v1.11.3
 
 Granatowe nagłówki grup ustawień z czerwonymi numerami. Tryb kompaktowy zwija filtry w Rankingach, Porównaniu, Mistrzostwach i Torach; zachowuje stan filtrów oraz wyniki, a podsumowanie pokazuje aktywne parametry. Preferencja zwijania jest zapamiętywana lokalnie osobno dla głównych filtrów, mistrzostw i torów. Bez zmian danych, sortowania i obliczeń.
+
+## v1.12 (review build)
+- PL/EN localization via `i18n.js`, language preference URL > saved choice > browser. Language switching reloads the same app; the statistical data and engine formulas remain unchanged. Theme default Auto; existing preference retained. CSV headers localized (PL/EN), decimal fields use locale without grouping; stable IDs for metrics/methods retained.
+- New UI strings should use `F1_T()` and the dictionary; never translate data keys, IDs or statistical formulas.
+
+- Review r2: URL > saved choice > Polish if present in navigator.languages or navigator.language > English. Cache keys updated for changed UI assets.
