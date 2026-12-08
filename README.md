@@ -1,4 +1,4 @@
-# F1 Records Lab v1.11.1
+# F1 Records Lab v1.11.2
 
 Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
@@ -63,3 +63,11 @@ Aktualizacja wizualna Pit Wall / Data Desk: motywy ciemny (domyślny), jasny ora
 ## v1.11.1
 
 Korekta jasnego motywu: czerwone nagłówki i boczne znaczniki grup filtrów, subtelnie zabarwione tła, wyróżnione pola kategorii i metody, wyraźniejszy fokus, przycisk pomocy i podsumowanie ustawień. Ciemny motyw oraz dane i logika bez zmian.
+
+## v1.11.2
+
+Jasna paleta Racing Red (#C51B2E), Midnight Blue (#263E60), Steel Blue (#E9EEF5) i Titanium (#F4F5F7). Nieprzezroczyste, chłodne tła zamiast różowego zabarwienia; czerwone znaczniki, aktywna nawigacja, paski wyników i fokus. Granatowe nagłówki, stalowoniebieska kolumna sortowania oraz spójne filtry mistrzostw i torów. Motyw ciemny, dane i logika bez zmian.
+
+## v1.11.3
+
+Granatowe nagłówki grup ustawień z czerwonymi numerami. Tryb kompaktowy zwija filtry w Rankingach, Porównaniu, Mistrzostwach i Torach; zachowuje stan filtrów oraz wyniki, a podsumowanie pokazuje aktywne parametry. Preferencja zwijania jest zapamiętywana lokalnie osobno dla głównych filtrów, mistrzostw i torów. Bez zmian danych, sortowania i obliczeń.
