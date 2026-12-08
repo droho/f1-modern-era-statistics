@@ -1,4 +1,4 @@
-# F1 Records Lab v1.9
+# F1 Records Lab v1.11
 
 Statyczny eksplorator rekordów kierowców F1 1950–2026. Domyślnie Modern Era (1970–2026); selektor All Time (1950–2026) i zakres własny. Bez serwera, API, logowania, zewnętrznych bibliotek i automatycznych aktualizacji. Otwórz `index.html` bezpośrednio lub opublikuj cały katalog na GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
@@ -55,3 +55,7 @@ SVG: Jules Roy / F1DB, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 ## v1.10
 
 Lista torów i typów torów automatycznie ograniczona do rozegranych rund w wybranych sezonach (włącznie z granicami). Wybór pozostaje, jeśli nadal jest dostępny; w przeciwnym razie wraca do wszystkich torów, również w stanie silnika obliczeniowego. Liczba obiektów w opcji „Wszystkie tory” odnosi się do wybranego okresu, niezależnie od kierowców i pozostałych filtrów. Historyczny selektor nitek nadal pozwala oglądać wszystkie konfiguracje wybranego obiektu. Dane, metody i sortowanie bez zmian.
+
+## v1.11
+
+Aktualizacja wizualna Pit Wall / Data Desk: motywy ciemny (domyślny), jasny oraz Auto według preferencji systemu; wybór zapisywany lokalnie niezależnie od resetu filtrów. Wspólne tokeny CSS, kontrastowe tabele z wyróżnieniem aktywnej kolumny, pasek statystyk, grupy filtrów głównych i systemowa typografia. W jasnym motywie pozostaje ciemny nagłówek marki, a nitki torów mają odwróconą kolorystykę CSS (pliki SVG bez zmian). Brak nowych grafik, fontów, bibliotek i żądań zewnętrznych. Dane oraz silniki statystyczne bez zmian.

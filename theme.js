@@ -1,0 +1,6 @@
+/* v1.11: visual preferences and layout only. */
+(()=>{'use strict';const root=document.documentElement,select=document.getElementById('themeChoice'),media=matchMedia('(prefers-color-scheme: dark)');
+function apply(pref,save=false){const resolved=pref==='auto'?(media.matches?'dark':'light'):pref;root.dataset.themePreference=pref;root.dataset.theme=resolved;select.value=pref;if(save)try{localStorage.setItem('f1-records-lab-theme',pref)}catch{}}
+apply(root.dataset.themePreference||'dark');select.addEventListener('change',()=>apply(select.value,true));media.addEventListener('change',()=>{if(select.value==='auto')apply('auto')});
+const grid=document.querySelector('#baseFilters .filters');grid.classList.add('design-filter-grid');for(const [title,ids] of [['01 / Zakres danych',['era','from','to','scope']],['02 / Sposób porównania',['metric','method','ref','min']],['03 / Widok rankingu',['search','sort','limit']]]){const g=document.createElement('div');g.className='design-filter-group';const t=document.createElement('div');t.className='design-group-title';t.textContent=title;g.append(t);for(const id of ids){const wrap=document.getElementById(id)?.closest('.field-wrap');if(wrap)g.append(wrap)}grid.append(g)}
+})();
